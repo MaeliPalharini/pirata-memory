@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Advent Pro", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f3f3;
+    color: white;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.papel-parede img {
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: auto;
+    z-index: -1;
+    background-repeat: round;
+    background-attachment: fixed;
+}
+
+/* Contêiner das cartas */
+.cartas-container {
+    display: grid;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas para telas maiores */
+    position: relative;
+}
+
+/* Cartas */
+.cartas {
+    position: relative;
+    width: 80px;
+    height: 110px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: pointer;
+    perspective: 1000px;
+    transform-origin: center center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cartas img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    border: 2px solid #7ab4cd;
+    box-shadow: 13px 5px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartas img.carta-frente {
+    transform: rotateY(0deg);
+}
+
+.cartas img.carta-verso {
+    transform: rotateY(180deg);
+}
+
+.cartas.virada {
+    transform: rotateY(180deg);
+}
+
+.tela-inicial, .tela-jogo, .selecao-nivel {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    display: flex;
+}
+
+.selecao-nivel {
+    margin-top: 100px;
+}
+
+.selecao-nivel h2 {
+    color: #012130;
+    background-color: #fdfdfd;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    width: 600px;
+}
+
+.btn {
+    font-family: "Advent Pro", sans-serif;
+    width: 300px;
+    background-color: #e0b275;
+    color: #012130;
+    border: none;
+    padding: 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 10px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:hover {
+    background-color: #5d8ea4;
+}
+
+#relogio {
+    margin-top: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: 800px;
+    box-shadow: 0px 4px 6px rgb(93, 142, 164);
+    font-size: 20px;
+    gap: 10px;
+}
+
+.gif-relogio {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.tempo-texto {
+    font-size: 30px;
+    color: #8c1919;
+}
+
+#tempo {
+    color: #8c1919;
+    font-size: 30px;
+}
+
+/* Estilos de conquista */
+.tela-conquistas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    margin: 20px;
+}
+
+.conquista-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.imagem-conquista {
+    width: 300px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    margin-top: 300px;
+}
+
+#selecionar-nivel.oculto,
+#tela-inicial.oculto {
+    display: none;
+}
+
+.oculto {
+    display: none;
+}
+
+/* Media queries para telas menores */
+@media (max-width: 600px) {
+    .papel-parede {
+        background-image: url('assets/papel-mobile.png');
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        background-repeat: repeat-y;
+    }
+
+    .papel-parede img {
+        display: none;
+    }
+
+    #container-pai {
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+        position: relative;
+        margin: 30px;
+    }
+
+    /* Centralizando e ajustando o layout de cartas para mobile */
+    .cartas-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas no mobile */
+        gap: 20px; /* Mantém o gap de 20px */
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        width: 100%; /* Para garantir que o contêiner se ajuste à tela */
+        max-width: 500px; /* Limita o tamanho do contêiner */
+        margin: 0 auto; /* Centraliza o contêiner */
+    }
+
+    .cartas {
+        width: 90px;
+        height: 120px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .selecao-nivel h2 {
+        font-size: 30px;
+        padding: 5px;
+        width: 80%;
+    }
+
+    .tela-inicial, .tela-jogo, .selecao-nivel {
+        width: 100%;
+        padding: 10px;
+        height: auto;
+        top: 60px;
+    }
+}
