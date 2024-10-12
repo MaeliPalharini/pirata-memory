@@ -1,6 +1,5 @@
 # 🏴☠️ Pirate Memory Game
 
-
 ## 📖 Descrição
 Pirate Memory Game é um jogo de memória divertido e temático onde os jogadores precisam encontrar pares de cartas escondidas. 
 O tema pirata do One Piece e as ilustrações tornam o jogo envolvente para todas as idades. Teste sua memória e desafie seus amigos!
