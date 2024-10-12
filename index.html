@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-br" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="https://icons8.com/icon/n5fN0NK4BJJA/time">
+    <link rel="stylesheet" href="https://icons8.com">
+    <title>Pirata King's Memory</title>
+</head>
+<body>
+    <div class="papel-parede">
+        <img src="assets/papel-menu.png" alt="papel">
+    </div>
+    <div id="container-pai">
+        <div id="tela-inicial" class="tela-inicial">
+            <button id="btn-iniciar-jogo" class="btn">Iniciar jogo</button>
+        </div>
+            <div class="tela-conquistas">
+                <div class="sem-conquista">
+                <img src="assets/bobo.png" alt="Sem Conquistas" class="bobo">
+                <button id="btn-conquistas" class="btn">Conquistas</button>
+                <audio><source src="assets/semconquista.mp3" type="audio/mpeg"></audio>
+                </div>
+                <div class="conquistas">
+                    <img src="assets/marujo.png" alt="Marujo" class="imagem-conquista">
+                    <p>Marujo</p>
+                </div>
+                <div class="conquista-card">
+                    <img src="assets/imediato.png" alt="Imediato" class="imagem-conquista">
+                    <p>Imediato</p>
+                </div>
+                <div class="conquista-card">
+                    <img src="assets/capitao.png" alt="Capitão" class="imagem-conquista">
+                    <p>Capitão</p>
+                </div>
+                <button id="btn-voltar-conquistas" class="btn">Voltar</button>
+
+       </div>
+    </div>
+        <div class="selecao-nivel oculto">
+            <h2>Escolha o nível que vai jogar</h2>
+            <button id="nivelMarujo" class="btn">Marujo</button>
+            <button id="nivelImediato" class="btn">Imediato</button>
+            <button id="nivelCapitao" class="btn">Capitão</button>
+            <button id="btn-voltar" class="btn">Voltar</button>
+        </div>
+<!--        <div id="tela-jogo" class="tela-jogo">-->
+<!--            <div class="cartas-container">-->
+<!--                <div id="relogio">-->
+<!--&lt;!&ndash;                    <img src="assets/relogio.gif" alt="Relógio GIF" class="gif-relogio">&ndash;&gt;-->
+<!--                    Tempo restante: <span id="tempo">00:00</span>-->
+<!--                </div>-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/1.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/1.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/2.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/2.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/3.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/3.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/4.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/4.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/5.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/5.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/6.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/6.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/7.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/7.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/8.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/8.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/9.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/9.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/10.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/10.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/11.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/11.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/12.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/12.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/13.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/13.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/14.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/14.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/15.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/15.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/16.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/16.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/17.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/17.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/18.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/18.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/19.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/19.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/20.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="cartas">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/0.png" alt="frente" class="carta-frente">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <img src="assets/20.png" alt="verso" class="carta-verso">&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
+<script src="scripts.js">
+</script>
+</body>
+</html>
