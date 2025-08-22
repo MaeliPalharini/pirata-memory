@@ -82,7 +82,7 @@ function gerarCartas(quantidade) {
     for (let i = 0; i < quantidade / 2; i++) {
         const cartaHTML = `
             <div class="cartas">
-                <img src="../assets/0.png" alt="frente" class="carta-frente">
+                <img src="assets/0.png" alt="frente" class="carta-frente">
                 <img src="assets/${(i + 1)}.png" alt="verso" class="carta-verso">
             </div>
         `;
@@ -112,7 +112,7 @@ function embaralhar(array) {
 function iniciarContagemRegressiva(tempo) {
     const relogioContainer = document.getElementById('relogio'); // Container para o relógio e o GIF
     relogioContainer.innerHTML = `
-        <img src="../assets/ampulheta.gif" alt="Relógio GIF" class="gif-relogio">
+        <img src="assets/ampulheta.gif" alt="Relógio GIF" class="gif-relogio">
         <span class="tempo-texto">Tempo restante: </span>
         <span id="tempo"></span>
     `;
@@ -226,9 +226,9 @@ function mostrarConquistas() {
         // Se não houver conquistas desbloqueadas
         containerPai.innerHTML = `
             <div class="sem-conquista">
-                <img src="../assets/bobo.png" alt="Sem Conquistas" id="imagem-bobo">
+                <img src="assets/bobo.png" alt="Sem Conquistas" id="imagem-bobo">
                 <audio id="audio-sem-conquista">
-                    <source src="../assets/semconquista.mp3" type="audio/mpeg">
+                    <source src="assets/semconquista.mp3" type="audio/mpeg">
                 </audio>
                 <button id="btn-voltar-conquistas" class="btn">Voltar</button>
             </div>
@@ -255,7 +255,7 @@ function mostrarConquistas() {
         containerPai.innerHTML = content + `
         <button id="btn-voltar-conquistas" class="btn">Voltar</button>
         <audio id="audio-conquista">
-            <source src="../assets/conquista.mp3" type="audio/mpeg">
+            <source src="assets/conquista.mp3" type="audio/mpeg">
         </audio>
     `;
 
@@ -273,7 +273,7 @@ function mostrarConquistas() {
     function mostrarTelaFinal() {
         document.getElementById('container-pai').innerHTML = `
         <div class="tela-final">
-            <img src="../assets/onepiece.gif" alt="one" class="onepiece">
+            <img src="assets/onepiece.gif" alt="one" class="onepiece">
             <div class="mensagem-final">
                 <h1>Parabéns, você conquistou todos os níveis e chegou ao One Piece!</h1>
                 <h2>Agora você é o Rei dos Piratas!</h2>

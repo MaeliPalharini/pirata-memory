@@ -22,7 +22,7 @@ body {
     width: 100%;
     height: 100%;
     z-index: -2;
-    background: url('../assets/papel-menu.png') no-repeat center center;
+    background: url('assets/papel-menu.png') no-repeat center center;
 
 }
 .tela-jogo {
@@ -245,7 +245,7 @@ body {
 /* Media queries para telas menores */
 @media (max-width: 600px) {
     .papel-parede {
-        background-image: url('../assets/papel-mobile.png');
+        background-image: url('assets/papel-mobile.png');
         background-size: cover;
         background-position: center;
         width: 100%;
