@@ -82,7 +82,7 @@ function gerarCartas(quantidade) {
     for (let i = 0; i < quantidade / 2; i++) {
         const cartaHTML = `
             <div class="cartas">
-                <img src="assets/0.png" alt="frente" class="carta-frente">
+                <img src="../assets/0.png" alt="frente" class="carta-frente">
                 <img src="assets/${(i + 1)}.png" alt="verso" class="carta-verso">
             </div>
         `;
@@ -112,7 +112,7 @@ function embaralhar(array) {
 function iniciarContagemRegressiva(tempo) {
     const relogioContainer = document.getElementById('relogio'); // Container para o relógio e o GIF
     relogioContainer.innerHTML = `
-        <img src="assets/ampulheta.gif" alt="Relógio GIF" class="gif-relogio">
+        <img src="../assets/ampulheta.gif" alt="Relógio GIF" class="gif-relogio">
         <span class="tempo-texto">Tempo restante: </span>
         <span id="tempo"></span>
     `;
@@ -177,6 +177,8 @@ function desvirarCartas() {
     }, 1000);
 }
 
+// document.getElementById('nevoeiro').style.display = 'none';
+
 // Função para resetar jogo
 function resetarJogo() {
     [primeiraCarta, segundaCarta, travaCartas] = [null, null, false];
@@ -202,20 +204,17 @@ function resetarJogo() {
     }
 }
 
-
 function proximoNivel(){
     if (nivelAtual === 'Marujo') {
         nivelAtual = 'Imediato';
+        iniciarJogo(nivelAtual);
     } else if (nivelAtual === 'Imediato') {
         nivelAtual = 'Capitao';
+        iniciarJogo(nivelAtual);
     } else {
-        alert('Você já completou todos os níveis!');
-        iniciarJogo('Capitao');
-        return;
+        mostrarTelaFinal();
     }
-    iniciarJogo(nivelAtual);
 }
-
 
 function mostrarConquistas() {
     const containerPai = document.getElementById('container-pai');
@@ -227,9 +226,9 @@ function mostrarConquistas() {
         // Se não houver conquistas desbloqueadas
         containerPai.innerHTML = `
             <div class="sem-conquista">
-                <img src="assets/bobo.png" alt="Sem Conquistas" id="imagem-bobo">
+                <img src="../assets/bobo.png" alt="Sem Conquistas" id="imagem-bobo">
                 <audio id="audio-sem-conquista">
-                    <source src="assets/semconquista.mp3" type="audio/mpeg">
+                    <source src="../assets/semconquista.mp3" type="audio/mpeg">
                 </audio>
                 <button id="btn-voltar-conquistas" class="btn">Voltar</button>
             </div>
@@ -256,7 +255,7 @@ function mostrarConquistas() {
         containerPai.innerHTML = content + `
         <button id="btn-voltar-conquistas" class="btn">Voltar</button>
         <audio id="audio-conquista">
-            <source src="assets/conquista.mp3" type="audio/mpeg">
+            <source src="../assets/conquista.mp3" type="audio/mpeg">
         </audio>
     `;
 
@@ -269,6 +268,19 @@ function mostrarConquistas() {
                 console.log('O navegador bloqueou a reprodução automática:', error);
             });
         }
+    }
+
+    function mostrarTelaFinal() {
+        document.getElementById('container-pai').innerHTML = `
+        <div class="tela-final">
+            <img src="../assets/onepiece.gif" alt="one" class="onepiece">
+            <div class="mensagem-final">
+                <h1>Parabéns, você conquistou todos os níveis e chegou ao One Piece!</h1>
+                <h2>Agora você é o Rei dos Piratas!</h2>
+                <button class="btn" onclick="mostrarTelaInicial()">Voltar ao início</button>
+            </div>
+        </div>
+    `;
     }
 }
 

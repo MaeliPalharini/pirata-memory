@@ -10,40 +10,43 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: 100vh;
-    overflow: hidden;
+    /*height: 100%;*/
+    /*overflow: hidden;*/
 }
 
 .papel-parede img {
     background-size: cover;
-    background-position: center;
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: auto;
-    z-index: -1;
-    background-repeat: round;
-    background-attachment: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background: url('../assets/papel-menu.png') no-repeat center center;
+
+}
+.tela-jogo {
+    position: relative;
 }
 
-/* Contêiner das cartas */
 .cartas-container {
     display: grid;
     gap: 20px;
     justify-content: center;
     padding: 20px;
-    max-width: 800px;
-    margin: 0 auto;
-    grid-template-columns: repeat(4, 1fr); /* 4 colunas para telas maiores */
+    max-width: 1600px;
+    /*margin: 0 auto;*/
+    grid-template-columns: repeat(4, 1fr);
     position: relative;
+    margin-bottom: 60px;
+    z-index: 1;
 }
 
-/* Cartas */
+
 .cartas {
     position: relative;
-    width: 80px;
-    height: 110px;
+    width: 160px;
+    height: 210px;
     transform-style: preserve-3d;
     transition: transform 0.6s;
     cursor: pointer;
@@ -78,6 +81,14 @@ body {
 
 .cartas.virada {
     transform: rotateY(180deg);
+}
+
+.tela-inicial {
+    margin-top: 270px;
+}
+
+.selecao-nivel{
+    padding-top: 130px;
 }
 
 .tela-inicial, .tela-jogo, .selecao-nivel {
@@ -119,6 +130,18 @@ body {
     align-items: center;
 }
 
+#btn-voltar {
+    background-color: #cf6804; /* um tom vermelho escuro bonito */
+    color: #fff;
+    font-weight: 400;
+}
+
+#btn-voltar:hover {
+    background-color: #012130;
+    color: #f8f6f6;
+    font-weight: 400;
+}
+
 .btn:hover {
     background-color: #5d8ea4;
 }
@@ -128,27 +151,27 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #ffffff;
+    background-color: rgb(1, 33, 48);
     border-radius: 10px;
-    width: 800px;
-    box-shadow: 0px 4px 6px rgb(93, 142, 164);
+    width: 700px;
+    z-index: 1;
     font-size: 20px;
     gap: 10px;
 }
 
 .gif-relogio {
-    width: 40px;
-    height: auto;
+    width: 110px;
+    /*height: auto;*/
     margin-right: 10px;
 }
 
 .tempo-texto {
     font-size: 30px;
-    color: #8c1919;
+    color: #c8780a;
 }
 
 #tempo {
-    color: #8c1919;
+    color: #b86e09;
     font-size: 30px;
 }
 
@@ -187,10 +210,42 @@ body {
     display: none;
 }
 
+.tela-final {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.5), rgba(200,200,200,0.3), rgba(100,100,100,0.6));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tela-final img.onepiece {
+    position: absolute;
+    bottom: 0;
+    width: 60%;
+    max-width: 500px;
+    z-index: 1;
+    opacity: 0.9;
+}
+
+.tela-final .mensagem-final {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(1, 33, 48, 0.85);
+    padding: 40px;
+    border-radius: 20px;
+    color: white;
+    max-width: 800px;
+    font-size: 28px;
+}
+
 /* Media queries para telas menores */
 @media (max-width: 600px) {
     .papel-parede {
-        background-image: url('assets/papel-mobile.png');
+        background-image: url('../assets/papel-mobile.png');
         background-size: cover;
         background-position: center;
         width: 100%;
@@ -218,13 +273,12 @@ body {
         margin: 30px;
     }
 
-    /* Centralizando e ajustando o layout de cartas para mobile */
     .cartas-container {
         grid-template-columns: repeat(2, 1fr); /* 2 colunas no mobile */
         gap: 20px; /* Mantém o gap de 20px */
         justify-content: center;
         align-items: center;
-        padding: 10px;
+        padding: 150px;
         width: 100%; /* Para garantir que o contêiner se ajuste à tela */
         max-width: 500px; /* Limita o tamanho do contêiner */
         margin: 0 auto; /* Centraliza o contêiner */
